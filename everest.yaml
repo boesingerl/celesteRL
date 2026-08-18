@@ -1,6 +1,6 @@
 ﻿- Name: Celeste RL
-  Version: 1.0.0
-  DLL: ModCode/bin/Debug/net7.0/RL.dll
+  Version: 2.0.0
+  DLL: ModCode/bin/Release/net7.0/RL.dll
   Dependencies:
     - Name: Everest
       Version: 1.3164.0

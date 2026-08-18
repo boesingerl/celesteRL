@@ -3,3 +3,6 @@ boesingerl_campaign= RL Agent Levels
 boesingerl_campaign_ForsakenTiles= RL Agent Level
 poem_boesingerl_campaign_ForsakenTiles_A= Level finished !
 
+boesingerl_celesteRL_Benchmark=celesteRL Benchmark
+boesingerl_celesteRL_Benchmark_jump_start=Jump Course
+boesingerl_celesteRL_Benchmark_jump_goal=Goal

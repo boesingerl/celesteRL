@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "transitions": {
+    "lvl_2->lvl_3": [
+      {"x": 344, "y": -24, "half_width": 16, "half_height": 12},
+      {"x": 392, "y": -72, "half_width": 16, "half_height": 16},
+      {"x": 472, "y": -72, "half_width": 24, "half_height": 16},
+      {"x": 512, "y": -152, "half_width": 16, "half_height": 24}
+    ]
+  }
+}

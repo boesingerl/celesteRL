@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "area_sid": "Celeste/1-ForsakenCity",
+  "main_route": [
+    "lvl_1",
+    "lvl_2",
+    "lvl_3",
+    "lvl_4",
+    "lvl_3b",
+    "lvl_5",
+    "lvl_6",
+    "lvl_6a",
+    "lvl_6b",
+    "lvl_6c",
+    "lvl_7",
+    "lvl_8",
+    "lvl_8b",
+    "lvl_9",
+    "lvl_9b",
+    "lvl_10",
+    "lvl_11",
+    "lvl_12",
+    "lvl_12a",
+    "lvl_end"
+  ],
+  "checkpoint_rooms": ["lvl_6", "lvl_9b"],
+  "room_max_episode_steps": 400
+}

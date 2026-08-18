@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "celeste-rl"
+version = "0.1.0"
+description = "A minimal visual PPO benchmark for Celeste"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "gymnasium==1.2.1",
+  "numpy==2.3.2",
+  "pillow==11.3.0",
+  "psutil==7.2.2",
+  "pyzmq==27.0.1",
+  "stable-baselines3==2.9.0",
+  "tensorboard==2.20.0",
+  "torch==2.13.0",
+]
+
+[project.scripts]
+celeste-rl = "celeste_rl.cli:main"
+
+[dependency-groups]
+dev = ["pytest==8.4.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["RLCode/celeste_rl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["live: requires a running Celeste bridge on port 7777"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }

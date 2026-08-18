@@ -42,25 +42,11 @@
       <Private>false</Private>
     </PackageReference>
 
-    <PackageReference Include="SkiaSharp" Version="2.88.3">
-    <Private>true</Private>
-      <ExcludeAssets>none</ExcludeAssets>
-      <IncludeAssets>all</IncludeAssets>
-      <PrivateAssets>contentfiles;analyzers;build</PrivateAssets>
-    </PackageReference>
-
-    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="2.88.3">
-    <Private>true</Private>
-      <ExcludeAssets>none</ExcludeAssets>
-      <IncludeAssets>all</IncludeAssets>
-      <PrivateAssets>contentfiles;analyzers;build</PrivateAssets>
-    </PackageReference>
-    
   </ItemGroup>
 
   <ItemGroup>
     <Reference Include="Celeste">
-      <HintPath>..\..\..\Celeste.dll</HintPath>
+      <HintPath>$(CELESTEGAMEPATH)\Celeste.dll</HintPath>
     </Reference>
     <Reference Include="MMHOOK_Celeste" HintPath="$(CELESTEGAMEPATH)\MMHOOK_Celeste.dll">
       <Private>false</Private>
